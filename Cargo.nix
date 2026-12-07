@@ -10670,9 +10670,9 @@ rec {
       };
       "serde_json" = rec {
         crateName = "serde_json";
-        version = "1.0.156";
+        version = "1.0.157";
         edition = "2021";
-        sha256 = "1hvw1y8pqxij2kiw908h18s93p9sfall6i3b8kkmwrsq2qp7gxjz";
+        sha256 = "1k5rgrb1glikgq6gqn0lb9zgmj6v6gc1wp5px74xyn2bhpbhgg6y";
         dependencies = [
           {
             name = "itoa";
