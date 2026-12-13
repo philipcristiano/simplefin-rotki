@@ -3091,7 +3091,7 @@ rec {
           }
           {
             name = "windows-sys";
-            packageId = "windows-sys 0.52.0";
+            packageId = "windows-sys 0.61.2";
             target = { target, features }: (target."windows" or false);
             features = [ "Win32_Foundation" "Win32_System_Diagnostics_Debug" ];
           }
@@ -5945,7 +5945,7 @@ rec {
         };
         resolvedDefaultFeatures = [ "default" ];
       };
-      "maud" = rec {
+      "maud 0.27.0" = rec {
         crateName = "maud";
         version = "0.27.0";
         edition = "2021";
@@ -5970,7 +5970,7 @@ rec {
           }
           {
             name = "maud_macros";
-            packageId = "maud_macros";
+            packageId = "maud_macros 0.27.0";
           }
         ];
         features = {
@@ -5988,7 +5988,54 @@ rec {
         };
         resolvedDefaultFeatures = [ "axum" "axum-core" "default" "http" ];
       };
-      "maud_macros" = rec {
+      "maud 0.28.0" = rec {
+        crateName = "maud";
+        version = "0.28.0";
+        edition = "2024";
+        sha256 = "0vhfmgpf531hd1xq6k2sggcvzjymr15c9lz5fdcqmrwajyrw6a8i";
+        authors = [
+          "Chris Wong <lambda.fairy@gmail.com>"
+        ];
+        dependencies = [
+          {
+            name = "axum-core";
+            packageId = "axum-core 0.5.6";
+            optional = true;
+          }
+          {
+            name = "http";
+            packageId = "http";
+            optional = true;
+          }
+          {
+            name = "itoa";
+            packageId = "itoa";
+          }
+          {
+            name = "maud_macros";
+            packageId = "maud_macros 0.28.0";
+          }
+        ];
+        features = {
+          "actix-web" = [ "actix-web-dep" "futures-util" ];
+          "actix-web-dep" = [ "dep:actix-web-dep" ];
+          "axum" = [ "axum-core" "http" ];
+          "axum-core" = [ "dep:axum-core" ];
+          "futures-util" = [ "dep:futures-util" ];
+          "http" = [ "dep:http" ];
+          "json" = [ "serde" "serde_json" ];
+          "poem" = [ "dep:poem" ];
+          "rocket" = [ "dep:rocket" ];
+          "salvo" = [ "salvo_core" "http" ];
+          "salvo_core" = [ "dep:salvo_core" ];
+          "serde" = [ "dep:serde" ];
+          "serde_json" = [ "dep:serde_json" ];
+          "submillisecond" = [ "dep:submillisecond" ];
+          "warp" = [ "dep:warp" ];
+        };
+        resolvedDefaultFeatures = [ "axum" "axum-core" "default" "http" ];
+      };
+      "maud_macros 0.27.0" = rec {
         crateName = "maud_macros";
         version = "0.27.0";
         edition = "2021";
@@ -6004,7 +6051,7 @@ rec {
           }
           {
             name = "proc-macro2-diagnostics";
-            packageId = "proc-macro2-diagnostics";
+            packageId = "proc-macro2-diagnostics 0.10.1";
             usesDefaultFeatures = false;
           }
           {
@@ -6014,6 +6061,37 @@ rec {
           {
             name = "syn";
             packageId = "syn 2.0.119";
+            features = [ "extra-traits" "full" ];
+          }
+        ];
+
+      };
+      "maud_macros 0.28.0" = rec {
+        crateName = "maud_macros";
+        version = "0.28.0";
+        edition = "2024";
+        sha256 = "0fpn08r7rs28mbv8gi54c1na2g93iynk6w02shbqfxbm5h7k73yl";
+        procMacro = true;
+        authors = [
+          "Chris Wong <lambda.fairy@gmail.com>"
+        ];
+        dependencies = [
+          {
+            name = "proc-macro2";
+            packageId = "proc-macro2";
+          }
+          {
+            name = "proc-macro2-diagnostics";
+            packageId = "proc-macro2-diagnostics 0.11.0";
+            features = [ "nightly" ];
+          }
+          {
+            name = "quote";
+            packageId = "quote";
+          }
+          {
+            name = "syn";
+            packageId = "syn 3.0.10";
             features = [ "extra-traits" "full" ];
           }
         ];
@@ -7906,7 +7984,7 @@ rec {
         };
         resolvedDefaultFeatures = [ "default" "proc-macro" ];
       };
-      "proc-macro2-diagnostics" = rec {
+      "proc-macro2-diagnostics 0.10.1" = rec {
         crateName = "proc-macro2-diagnostics";
         version = "0.10.1";
         edition = "2018";
@@ -7940,6 +8018,49 @@ rec {
           "default" = [ "colors" ];
           "yansi" = [ "dep:yansi" ];
         };
+      };
+      "proc-macro2-diagnostics 0.11.0" = rec {
+        crateName = "proc-macro2-diagnostics";
+        version = "0.11.0";
+        edition = "2018";
+        sha256 = "0pjr9ch6gzfn0a746wgqrgl8m4lng81hrnzzkvfwisvlz4g1x4nz";
+        libName = "proc_macro2_diagnostics";
+        authors = [
+          "Sergio Benitez <sb@sergio.bz>"
+        ];
+        dependencies = [
+          {
+            name = "proc-macro2";
+            packageId = "proc-macro2";
+          }
+          {
+            name = "quote";
+            packageId = "quote";
+          }
+          {
+            name = "syn";
+            packageId = "syn 3.0.10";
+            usesDefaultFeatures = false;
+            features = [ "parsing" "printing" ];
+          }
+        ];
+        buildDependencies = [
+          {
+            name = "version_check";
+            packageId = "version_check";
+            optional = true;
+          }
+        ];
+        devDependencies = [
+          {
+            name = "version_check";
+            packageId = "version_check";
+          }
+        ];
+        features = {
+          "nightly" = [ "dep:version_check" ];
+        };
+        resolvedDefaultFeatures = [ "nightly" ];
       };
       "prost" = rec {
         crateName = "prost";
@@ -8275,7 +8396,7 @@ rec {
           }
           {
             name = "windows-sys";
-            packageId = "windows-sys 0.52.0";
+            packageId = "windows-sys 0.61.2";
             target = { target, features }: (target."windows" or false);
             features = [ "Win32_Foundation" "Win32_System_IO" "Win32_Networking_WinSock" ];
           }
@@ -10043,7 +10164,7 @@ rec {
           }
           {
             name = "windows-sys";
-            packageId = "windows-sys 0.52.0";
+            packageId = "windows-sys 0.61.2";
             usesDefaultFeatures = false;
             target = { target, features }: (target."windows" or false);
             features = [ "Win32_Foundation" "Win32_Security_Cryptography" ];
@@ -11134,7 +11255,7 @@ rec {
           }
           {
             name = "maud";
-            packageId = "maud";
+            packageId = "maud 0.27.0";
             optional = true;
             features = [ "axum" ];
           }
@@ -11586,7 +11707,7 @@ rec {
           }
           {
             name = "maud";
-            packageId = "maud";
+            packageId = "maud 0.28.0";
             features = [ "axum" ];
           }
           {
@@ -14840,7 +14961,7 @@ rec {
         dependencies = [
           {
             name = "windows-sys";
-            packageId = "windows-sys 0.52.0";
+            packageId = "windows-sys 0.61.2";
             target = { target, features }: (target."windows" or false);
             features = [ "Win32_Foundation" "Win32_Storage_FileSystem" "Win32_System_Console" "Win32_System_SystemInformation" ];
           }
@@ -15500,7 +15621,7 @@ rec {
           "Win32_Web" = [ "Win32" ];
           "Win32_Web_InternetExplorer" = [ "Win32_Web" ];
         };
-        resolvedDefaultFeatures = [ "Win32" "Win32_Foundation" "Win32_Networking" "Win32_Networking_WinSock" "Win32_Security" "Win32_Security_Cryptography" "Win32_Storage" "Win32_Storage_FileSystem" "Win32_System" "Win32_System_Console" "Win32_System_Diagnostics" "Win32_System_Diagnostics_Debug" "Win32_System_IO" "Win32_System_SystemInformation" "Win32_System_Threading" "default" ];
+        resolvedDefaultFeatures = [ "Win32" "Win32_Foundation" "Win32_System" "Win32_System_Threading" "default" ];
       };
       "windows-sys 0.61.2" = rec {
         crateName = "windows-sys";
@@ -15762,7 +15883,7 @@ rec {
           "Win32_Web" = [ "Win32" ];
           "Win32_Web_InternetExplorer" = [ "Win32_Web" ];
         };
-        resolvedDefaultFeatures = [ "Wdk" "Wdk_Foundation" "Wdk_Storage" "Wdk_Storage_FileSystem" "Wdk_System" "Wdk_System_IO" "Win32" "Win32_Foundation" "Win32_Networking" "Win32_Networking_WinSock" "Win32_Security" "Win32_Security_Authentication" "Win32_Security_Authentication_Identity" "Win32_Security_Credentials" "Win32_Security_Cryptography" "Win32_Storage" "Win32_Storage_FileSystem" "Win32_System" "Win32_System_Console" "Win32_System_IO" "Win32_System_LibraryLoader" "Win32_System_Memory" "Win32_System_Pipes" "Win32_System_SystemInformation" "Win32_System_SystemServices" "Win32_System_Threading" "Win32_System_WindowsProgramming" "default" ];
+        resolvedDefaultFeatures = [ "Wdk" "Wdk_Foundation" "Wdk_Storage" "Wdk_Storage_FileSystem" "Wdk_System" "Wdk_System_IO" "Win32" "Win32_Foundation" "Win32_Networking" "Win32_Networking_WinSock" "Win32_Security" "Win32_Security_Authentication" "Win32_Security_Authentication_Identity" "Win32_Security_Credentials" "Win32_Security_Cryptography" "Win32_Storage" "Win32_Storage_FileSystem" "Win32_System" "Win32_System_Console" "Win32_System_Diagnostics" "Win32_System_Diagnostics_Debug" "Win32_System_IO" "Win32_System_LibraryLoader" "Win32_System_Memory" "Win32_System_Pipes" "Win32_System_SystemInformation" "Win32_System_SystemServices" "Win32_System_Threading" "Win32_System_WindowsProgramming" "default" ];
       };
       "windows-targets" = rec {
         crateName = "windows-targets";
