@@ -14010,9 +14010,9 @@ rec {
       };
       "uuid" = rec {
         crateName = "uuid";
-        version = "1.29.3";
+        version = "1.30.0";
         edition = "2021";
-        sha256 = "0r1v5bh3xrdqgrywfmg9yqplyjm018a5gs0345qvvx52zxfv251w";
+        sha256 = "0jw4pmh807xvmk5f6dxynqv17xx31hknmh04fhcnp80rz8ia3yr2";
         dependencies = [
           {
             name = "getrandom";
@@ -14053,17 +14053,16 @@ rec {
           "borsh" = [ "dep:borsh" "dep:borsh-derive" ];
           "bytemuck" = [ "dep:bytemuck" ];
           "default" = [ "std" ];
-          "fast-rng" = [ "rng" "dep:rand" ];
-          "js" = [ "dep:wasm-bindgen" "dep:js-sys" ];
+          "fast-rng" = [ "rng-rand" ];
+          "js" = [ "dep:wasm-bindgen" "dep:js-sys" "dep:uuid-rng-internal-lib" "uuid-rng-internal-lib/js" ];
           "md5" = [ "dep:md-5" ];
           "rng" = [ "dep:getrandom" ];
-          "rng-getrandom" = [ "rng" "dep:getrandom" "uuid-rng-internal-lib" "uuid-rng-internal-lib/getrandom" ];
-          "rng-rand" = [ "rng" "dep:rand" "uuid-rng-internal-lib" "uuid-rng-internal-lib/rand" ];
+          "rng-getrandom" = [ "rng" "dep:getrandom" "dep:uuid-rng-internal-lib" "uuid-rng-internal-lib/getrandom" ];
+          "rng-rand" = [ "rng" "dep:rand" "dep:uuid-rng-internal-lib" "uuid-rng-internal-lib/rand" ];
           "serde" = [ "dep:serde_core" ];
           "sha1" = [ "dep:sha1_smol" ];
           "slog" = [ "dep:slog" ];
           "std" = [ "wasm-bindgen?/std" "js-sys?/std" ];
-          "uuid-rng-internal-lib" = [ "dep:uuid-rng-internal-lib" ];
           "v3" = [ "md5" ];
           "v4" = [ "rng" ];
           "v5" = [ "sha1" ];
