@@ -5555,7 +5555,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.22";
+            packageId = "thiserror 2.0.23";
           }
           {
             name = "windows-link";
@@ -6690,7 +6690,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.22";
+            packageId = "thiserror 2.0.23";
             optional = true;
             usesDefaultFeatures = false;
           }
@@ -6813,7 +6813,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.22";
+            packageId = "thiserror 2.0.23";
             usesDefaultFeatures = false;
           }
           {
@@ -7017,7 +7017,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.22";
+            packageId = "thiserror 2.0.23";
             optional = true;
             usesDefaultFeatures = false;
           }
@@ -8158,7 +8158,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.22";
+            packageId = "thiserror 2.0.23";
           }
           {
             name = "tokio";
@@ -8285,7 +8285,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.22";
+            packageId = "thiserror 2.0.23";
           }
           {
             name = "tinyvec";
@@ -11262,7 +11262,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.22";
+            packageId = "thiserror 2.0.23";
           }
           {
             name = "tonic";
@@ -11694,7 +11694,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.22";
+            packageId = "thiserror 2.0.23";
           }
           {
             name = "tokio";
@@ -12074,18 +12074,18 @@ rec {
         ];
 
       };
-      "thiserror 2.0.22" = rec {
+      "thiserror 2.0.23" = rec {
         crateName = "thiserror";
-        version = "2.0.22";
+        version = "2.0.23";
         edition = "2021";
-        sha256 = "1fijzk52vk7593vsjv5s6j2l4izhbhc2j51zn9vyvbdv9z0jfwvv";
+        sha256 = "1qj9cymxvqbffnqxsqa82dnp16iblqxgs0gy8yavhmcz5di1pdlx";
         authors = [
           "David Tolnay <dtolnay@gmail.com>"
         ];
         dependencies = [
           {
             name = "thiserror-impl";
-            packageId = "thiserror-impl 2.0.22";
+            packageId = "thiserror-impl 2.0.23";
           }
         ];
         features = {
@@ -12119,11 +12119,11 @@ rec {
         ];
 
       };
-      "thiserror-impl 2.0.22" = rec {
+      "thiserror-impl 2.0.23" = rec {
         crateName = "thiserror-impl";
-        version = "2.0.22";
+        version = "2.0.23";
         edition = "2021";
-        sha256 = "0ywf1gli8l7wzrc0s9dpnqxjr0bdajcamffzn5wffidgyzksb1mr";
+        sha256 = "0as2g15avbm5r289amaciw53p4p8k62fjh38qygrplkymiflcyv4";
         procMacro = true;
         libName = "thiserror_impl";
         authors = [
