@@ -509,7 +509,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             usesDefaultFeatures = false;
             features = [ "clone-impls" "full" "parsing" "printing" "proc-macro" "visit-mut" ];
           }
@@ -1300,14 +1300,14 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "full" "fold" ];
           }
         ];
         devDependencies = [
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "full" "fold" "parsing" ];
           }
         ];
@@ -1697,7 +1697,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "full" ];
           }
         ];
@@ -2400,7 +2400,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "full" "extra-traits" ];
           }
         ];
@@ -2431,7 +2431,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
           }
         ];
 
@@ -2656,7 +2656,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
           }
         ];
         features = {
@@ -3392,7 +3392,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "full" ];
           }
         ];
@@ -5475,7 +5475,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
           }
         ];
         features = {
@@ -5579,7 +5579,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.26";
+            packageId = "thiserror 2.0.27";
           }
           {
             name = "windows-link";
@@ -5613,7 +5613,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "full" ];
           }
         ];
@@ -6078,7 +6078,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "extra-traits" "full" ];
           }
         ];
@@ -6721,7 +6721,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.26";
+            packageId = "thiserror 2.0.27";
             optional = true;
             usesDefaultFeatures = false;
           }
@@ -6844,7 +6844,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.26";
+            packageId = "thiserror 2.0.27";
             usesDefaultFeatures = false;
           }
           {
@@ -7048,7 +7048,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.26";
+            packageId = "thiserror 2.0.27";
             optional = true;
             usesDefaultFeatures = false;
           }
@@ -7455,7 +7455,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             usesDefaultFeatures = false;
             features = [ "parsing" "printing" "clone-impls" "proc-macro" "full" "visit-mut" ];
           }
@@ -8026,7 +8026,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             usesDefaultFeatures = false;
             features = [ "parsing" "printing" ];
           }
@@ -8189,7 +8189,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.26";
+            packageId = "thiserror 2.0.27";
           }
           {
             name = "tokio";
@@ -8316,7 +8316,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.26";
+            packageId = "thiserror 2.0.27";
           }
           {
             name = "tinyvec";
@@ -8800,7 +8800,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
           }
         ];
 
@@ -10719,7 +10719,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             usesDefaultFeatures = false;
             features = [ "clone-impls" "derive" "parsing" "printing" "proc-macro" ];
           }
@@ -11131,7 +11131,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "extra-traits" "full" "parsing" ];
           }
         ];
@@ -11293,7 +11293,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.26";
+            packageId = "thiserror 2.0.27";
           }
           {
             name = "tonic";
@@ -11725,7 +11725,7 @@ rec {
           }
           {
             name = "thiserror";
-            packageId = "thiserror 2.0.26";
+            packageId = "thiserror 2.0.27";
           }
           {
             name = "tokio";
@@ -12025,11 +12025,11 @@ rec {
         };
         resolvedDefaultFeatures = [ "clone-impls" "default" "derive" "extra-traits" "full" "parsing" "printing" "proc-macro" ];
       };
-      "syn 3.0.11" = rec {
+      "syn 3.0.12" = rec {
         crateName = "syn";
-        version = "3.0.11";
+        version = "3.0.12";
         edition = "2021";
-        sha256 = "1wmfjwcy97narbl4xnsrkc5mnr5qdqw4wj3j2rxhaxxbhxzzx52s";
+        sha256 = "1r9s1zrfsp1fbqs2284lwyg1hn48hg194yj2pa241mickskflbmp";
         authors = [
           "David Tolnay <dtolnay@gmail.com>"
         ];
@@ -12101,7 +12101,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             usesDefaultFeatures = false;
             features = [ "derive" "parsing" "printing" "clone-impls" "visit" "extra-traits" ];
           }
@@ -12128,18 +12128,18 @@ rec {
         ];
 
       };
-      "thiserror 2.0.26" = rec {
+      "thiserror 2.0.27" = rec {
         crateName = "thiserror";
-        version = "2.0.26";
+        version = "2.0.27";
         edition = "2021";
-        sha256 = "08mn3sw8nd6x8whd64cngmvaap1m88jmm7bj2330qp16xbkrgl7f";
+        sha256 = "1imprwbkljw3p5a29z17csyff8dxgydmki5qgbdg93licrr140pa";
         authors = [
           "David Tolnay <dtolnay@gmail.com>"
         ];
         dependencies = [
           {
             name = "thiserror-impl";
-            packageId = "thiserror-impl 2.0.26";
+            packageId = "thiserror-impl 2.0.27";
           }
         ];
         features = {
@@ -12173,11 +12173,11 @@ rec {
         ];
 
       };
-      "thiserror-impl 2.0.26" = rec {
+      "thiserror-impl 2.0.27" = rec {
         crateName = "thiserror-impl";
-        version = "2.0.26";
+        version = "2.0.27";
         edition = "2021";
-        sha256 = "05lfz9bajr4a4cgq22gikhkv1vka43q9zv4grysab5yl6qakc8wi";
+        sha256 = "07qfg9p2dc1l4jg8899jm39zzssj6q8cghjja08l484yrx3vizwa";
         procMacro = true;
         libName = "thiserror_impl";
         authors = [
@@ -12194,7 +12194,11 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
+          }
+          {
+            name = "unicode-ident";
+            packageId = "unicode-ident";
           }
         ];
 
@@ -12507,7 +12511,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "full" ];
           }
         ];
@@ -13541,7 +13545,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             usesDefaultFeatures = false;
             features = [ "full" "parsing" "printing" "visit-mut" "clone-impls" "extra-traits" "proc-macro" ];
           }
@@ -14342,7 +14346,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "visit" "visit-mut" "full" "extra-traits" ];
           }
           {
@@ -16154,7 +16158,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "fold" "visit" ];
           }
           {
@@ -16270,7 +16274,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "fold" "visit" ];
           }
           {
@@ -16404,7 +16408,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.11";
+            packageId = "syn 3.0.12";
             features = [ "extra-traits" ];
           }
         ];
