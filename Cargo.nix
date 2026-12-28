@@ -100,6 +100,16 @@ rec {
           "rustc-dep-of-std" = [ "core" ];
         };
       };
+      "adler32furious" = rec {
+        crateName = "adler32furious";
+        version = "0.1.2";
+        edition = "2021";
+        sha256 = "1g4my52394lh7mhzh42wyv3lx20yvj6kn4an5cgc9gxcgssyczas";
+        features = {
+          "default" = [ "std" ];
+        };
+        resolvedDefaultFeatures = [ "std" ];
+      };
       "aead" = rec {
         crateName = "aead";
         version = "0.5.2";
@@ -416,9 +426,9 @@ rec {
       };
       "async-compression" = rec {
         crateName = "async-compression";
-        version = "0.4.54";
+        version = "0.4.55";
         edition = "2018";
-        sha256 = "060ayjapygha8zjwhncqg02v87l73pyg4hqi9944g560s95j4c8c";
+        sha256 = "114ghykfqdvzh9qa16h5xa32vfg2n6gf601mr7k5723qynnchpiz";
         libName = "async_compression";
         authors = [
           "Wim Looman <wim@nemo157.com>"
@@ -480,9 +490,9 @@ rec {
       };
       "async-trait" = rec {
         crateName = "async-trait";
-        version = "0.1.92";
+        version = "0.1.95";
         edition = "2021";
-        sha256 = "0rqn5iga1hlv2lm8xzav1zhar46jb4dvx89i6kfv93kb53maxxl2";
+        sha256 = "1ygwysd5cxphpl654lvsd6gmmv3qj1qpqb64dgyqs0g9s519liqy";
         procMacro = true;
         libName = "async_trait";
         authors = [
@@ -499,7 +509,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             usesDefaultFeatures = false;
             features = [ "clone-impls" "full" "parsing" "printing" "proc-macro" "visit-mut" ];
           }
@@ -1290,14 +1300,14 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "full" "fold" ];
           }
         ];
         devDependencies = [
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "full" "fold" "parsing" ];
           }
         ];
@@ -1384,9 +1394,9 @@ rec {
       };
       "cc" = rec {
         crateName = "cc";
-        version = "1.15.0";
+        version = "1.16.0";
         edition = "2021";
-        sha256 = "05gr4p5ibr6rv42p3553hg53ia1pjs30ppa811wq2nkaxbb43k3b";
+        sha256 = "1r1v1f8344b1w93fhmdx8mlckyg0g8r46yxad8i8vfk4imrf8fbp";
         dependencies = [
           {
             name = "find-msvc-tools";
@@ -1687,7 +1697,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "full" ];
           }
         ];
@@ -1740,9 +1750,9 @@ rec {
       };
       "compression-codecs" = rec {
         crateName = "compression-codecs";
-        version = "0.4.49";
+        version = "0.4.50";
         edition = "2018";
-        sha256 = "0rykxkrcz4lx076ni179k3v9zn3526x9dfp1y3bciqpvi06zqf7r";
+        sha256 = "0f8g7l9qqj1z3azzx4pawwf0m1qf1d2bhdb7bdack6imgwxkw8pa";
         libName = "compression_codecs";
         authors = [
           "Wim Looman <wim@nemo157.com>"
@@ -2244,9 +2254,9 @@ rec {
       };
       "curve25519-dalek" = rec {
         crateName = "curve25519-dalek";
-        version = "5.1.0";
+        version = "5.1.1";
         edition = "2024";
-        sha256 = "0vsizwph4h6ysh5w5fkz064syiqm9yfymx8cmijys9knkddamhcl";
+        sha256 = "0myvzi5qiviymzv53pcddfiaf0y9hl7jps9bi4xfzlwxwxv0d7bc";
         libName = "curve25519_dalek";
         authors = [
           "Isis Lovecruft <isis@patternsinthevoid.net>"
@@ -2390,7 +2400,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "full" "extra-traits" ];
           }
         ];
@@ -2421,7 +2431,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
           }
         ];
 
@@ -2646,7 +2656,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
           }
         ];
         features = {
@@ -3041,7 +3051,7 @@ rec {
           }
           {
             name = "windows-sys";
-            packageId = "windows-sys 0.52.0";
+            packageId = "windows-sys 0.61.2";
             target = { target, features }: (target."windows" or false);
             features = [ "Win32_Foundation" "Win32_System_Diagnostics_Debug" ];
           }
@@ -3122,9 +3132,9 @@ rec {
       };
       "flate2" = rec {
         crateName = "flate2";
-        version = "1.1.11";
+        version = "1.2.0";
         edition = "2018";
-        sha256 = "1i44w2j9sw5lqvkrw0d0d3dnn84zrz3nzlsyyrq6wr3b68l4jvb2";
+        sha256 = "1iw675g9sm9g5awaalfzdgpkjbxgahp2n9kfd5b6n2ri6aw0lnlp";
         authors = [
           "Alex Crichton <alex@alexcrichton.com>"
           "Josh Triplett <josh@joshtriplett.org>"
@@ -3143,11 +3153,24 @@ rec {
             features = [ "simd" ];
           }
           {
+            name = "sirocco";
+            packageId = "sirocco";
+            optional = true;
+            usesDefaultFeatures = false;
+            features = [ "alloc" ];
+          }
+          {
             name = "zlib-rs";
             packageId = "zlib-rs";
             optional = true;
             usesDefaultFeatures = false;
             features = [ "rust-allocator" ];
+          }
+        ];
+        devDependencies = [
+          {
+            name = "miniz_oxide";
+            packageId = "miniz_oxide";
           }
         ];
         features = {
@@ -3160,8 +3183,9 @@ rec {
           "libz-sys" = [ "dep:libz-sys" ];
           "miniz-sys" = [ "rust_backend" ];
           "miniz_oxide" = [ "any_impl" "dep:miniz_oxide" "dep:crc32fast" ];
-          "runtime_detection" = [ "zlib-rs?/std" "crc32fast?/std" ];
+          "runtime_detection" = [ "zlib-rs?/std" "sirocco?/std" "crc32fast?/std" ];
           "rust_backend" = [ "miniz_oxide" "any_impl" ];
+          "sirocco" = [ "any_impl" "dep:sirocco" "dep:crc32fast" ];
           "zlib" = [ "any_c_zlib" "libz-sys" "dep:crc32fast" ];
           "zlib-default" = [ "any_c_zlib" "libz-sys/default" "dep:crc32fast" ];
           "zlib-ng" = [ "any_c_zlib" "libz-ng-sys" "dep:crc32fast" ];
@@ -3368,7 +3392,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "full" ];
           }
         ];
@@ -5451,7 +5475,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
           }
         ];
         features = {
@@ -5589,7 +5613,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "full" ];
           }
         ];
@@ -5667,9 +5691,9 @@ rec {
       };
       "js-sys" = rec {
         crateName = "js-sys";
-        version = "0.3.107";
+        version = "0.3.108";
         edition = "2021";
-        sha256 = "0fjdb084avbdxqb6n14lzszwn91wg88npasfym7bz2q9ahhrvh4d";
+        sha256 = "0jd8nx49q1fsbnwy7qs4cmwssii4lni0b0j9m4l72b0k18gmz49k";
         libName = "js_sys";
         authors = [
           "The wasm-bindgen Developers"
@@ -5684,6 +5708,13 @@ rec {
             packageId = "futures-util";
             optional = true;
             usesDefaultFeatures = false;
+          }
+          {
+            name = "tokio";
+            packageId = "tokio";
+            usesDefaultFeatures = false;
+            target = { target, features }: (("emscripten" == target."os" or null) && (target."wasm_bindgen_unstable_tokio" or false));
+            features = [ "rt" "time" ];
           }
           {
             name = "wasm-bindgen";
@@ -6047,7 +6078,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "extra-traits" "full" ];
           }
         ];
@@ -7424,7 +7455,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             usesDefaultFeatures = false;
             features = [ "parsing" "printing" "clone-impls" "proc-macro" "full" "visit-mut" ];
           }
@@ -7921,9 +7952,9 @@ rec {
       };
       "proc-macro2" = rec {
         crateName = "proc-macro2";
-        version = "1.0.107";
+        version = "1.0.113";
         edition = "2021";
-        sha256 = "1nb6ly8kp65f724kj73ippc7lvydss24sm2vagk6qpklpg4pwplq";
+        sha256 = "0agjpvhsxyqq7kldkv3fvq84y6qks24whbcnxc48z42bxv4jix80";
         libName = "proc_macro2";
         authors = [
           "David Tolnay <dtolnay@gmail.com>"
@@ -7995,7 +8026,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             usesDefaultFeatures = false;
             features = [ "parsing" "printing" ];
           }
@@ -8352,7 +8383,7 @@ rec {
           }
           {
             name = "windows-sys";
-            packageId = "windows-sys 0.52.0";
+            packageId = "windows-sys 0.61.2";
             target = { target, features }: (target."windows" or false);
             features = [ "Win32_Foundation" "Win32_System_IO" "Win32_Networking_WinSock" ];
           }
@@ -8769,7 +8800,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
           }
         ];
 
@@ -10120,7 +10151,7 @@ rec {
           }
           {
             name = "windows-sys";
-            packageId = "windows-sys 0.52.0";
+            packageId = "windows-sys 0.61.2";
             usesDefaultFeatures = false;
             target = { target, features }: (target."windows" or false);
             features = [ "Win32_Foundation" "Win32_Security_Cryptography" ];
@@ -10688,7 +10719,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             usesDefaultFeatures = false;
             features = [ "clone-impls" "derive" "parsing" "printing" "proc-macro" ];
           }
@@ -11100,7 +11131,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "extra-traits" "full" "parsing" ];
           }
         ];
@@ -11726,6 +11757,29 @@ rec {
         ];
 
       };
+      "sirocco" = rec {
+        crateName = "sirocco";
+        version = "0.4.3";
+        edition = "2021";
+        sha256 = "1arzw3pxga435lmivr71d8zs6pirjnamwd03zrqb9wij9l5vc2zy";
+        dependencies = [
+          {
+            name = "adler32furious";
+            packageId = "adler32furious";
+            usesDefaultFeatures = false;
+          }
+          {
+            name = "crc32fast";
+            packageId = "crc32fast";
+            usesDefaultFeatures = false;
+          }
+        ];
+        features = {
+          "default" = [ "std" ];
+          "std" = [ "alloc" "adler32furious/std" "crc32fast/std" ];
+        };
+        resolvedDefaultFeatures = [ "alloc" "std" ];
+      };
       "slab" = rec {
         crateName = "slab";
         version = "0.4.12";
@@ -11971,11 +12025,11 @@ rec {
         };
         resolvedDefaultFeatures = [ "clone-impls" "default" "derive" "extra-traits" "full" "parsing" "printing" "proc-macro" ];
       };
-      "syn 3.0.10" = rec {
+      "syn 3.0.11" = rec {
         crateName = "syn";
-        version = "3.0.10";
+        version = "3.0.11";
         edition = "2021";
-        sha256 = "0ygaz8ccgap0vb0faifk1xv1p2sayg490r038fab1c57lfzcrsaa";
+        sha256 = "1wmfjwcy97narbl4xnsrkc5mnr5qdqw4wj3j2rxhaxxbhxzzx52s";
         authors = [
           "David Tolnay <dtolnay@gmail.com>"
         ];
@@ -12047,7 +12101,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             usesDefaultFeatures = false;
             features = [ "derive" "parsing" "printing" "clone-impls" "visit" "extra-traits" ];
           }
@@ -12140,7 +12194,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
           }
         ];
 
@@ -12453,7 +12507,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "full" ];
           }
         ];
@@ -13487,7 +13541,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             usesDefaultFeatures = false;
             features = [ "full" "parsing" "printing" "visit-mut" "clone-impls" "extra-traits" "proc-macro" ];
           }
@@ -14169,9 +14223,9 @@ rec {
       };
       "wasm-bindgen" = rec {
         crateName = "wasm-bindgen";
-        version = "0.2.130";
+        version = "0.2.131";
         edition = "2021";
-        sha256 = "071xi9mqha1vdrxsjgndjgcf0azkl8g5yahkn2qbiiynvla1q650";
+        sha256 = "0s2qhl995c6lx2xv1v3y8sjv8x2pa0zx2ilqs7fvhrbhj4agir8q";
         libName = "wasm_bindgen";
         authors = [
           "The wasm-bindgen Developers"
@@ -14214,9 +14268,9 @@ rec {
       };
       "wasm-bindgen-futures" = rec {
         crateName = "wasm-bindgen-futures";
-        version = "0.4.80";
+        version = "0.4.81";
         edition = "2021";
-        sha256 = "00f5mq5rx8wzbq98svcjbb4r79i7k15d08nb1kb8ldmmghrf052y";
+        sha256 = "1330bqfj77kxn20ph62jsys961ap4r56nlzji9ml7nap957mf6r5";
         libName = "wasm_bindgen_futures";
         authors = [
           "The wasm-bindgen Developers"
@@ -14226,13 +14280,6 @@ rec {
             name = "js-sys";
             packageId = "js-sys";
             usesDefaultFeatures = false;
-          }
-          {
-            name = "tokio";
-            packageId = "tokio";
-            usesDefaultFeatures = false;
-            target = { target, features }: (("emscripten" == target."os" or null) && (target."wasm_bindgen_unstable_tokio" or false));
-            features = [ "rt" "time" ];
           }
           {
             name = "wasm-bindgen";
@@ -14249,9 +14296,9 @@ rec {
       };
       "wasm-bindgen-macro" = rec {
         crateName = "wasm-bindgen-macro";
-        version = "0.2.130";
+        version = "0.2.131";
         edition = "2021";
-        sha256 = "1ncfybmdiczbsjz8a257a13k8n7dnl15khvgjrkbzgcslc11m4vf";
+        sha256 = "1a5ij6dz6r21qfzgsr9nk6jxkmwf399iwwhr0c1mdlv20lpalwnq";
         procMacro = true;
         libName = "wasm_bindgen_macro";
         authors = [
@@ -14273,9 +14320,9 @@ rec {
       };
       "wasm-bindgen-macro-support" = rec {
         crateName = "wasm-bindgen-macro-support";
-        version = "0.2.130";
+        version = "0.2.131";
         edition = "2021";
-        sha256 = "0fm58fh6gkhlmi15rhzvcgz35x5s6kkvi9ik3s1vsmg4h11bb91c";
+        sha256 = "1qazp44cfqy81zz6p4bkcb890355k5m22l27c7c3in4hwr1j5q3y";
         libName = "wasm_bindgen_macro_support";
         authors = [
           "The wasm-bindgen Developers"
@@ -14295,7 +14342,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "visit" "visit-mut" "full" "extra-traits" ];
           }
           {
@@ -14309,10 +14356,10 @@ rec {
       };
       "wasm-bindgen-shared" = rec {
         crateName = "wasm-bindgen-shared";
-        version = "0.2.130";
+        version = "0.2.131";
         edition = "2021";
         links = "wasm_bindgen";
-        sha256 = "17iq85zyk1z7hq533c0apj5ix0y0ks35fbszxv31cl3jk0vrq7rv";
+        sha256 = "1d47pikm2cgr8hnpimzy2g170mvl8jwfm5s7gbzf95lxvfpizpns";
         libName = "wasm_bindgen_shared";
         authors = [
           "The wasm-bindgen Developers"
@@ -14327,9 +14374,9 @@ rec {
       };
       "web-sys" = rec {
         crateName = "web-sys";
-        version = "0.3.107";
+        version = "0.3.108";
         edition = "2021";
-        sha256 = "125b0y934gyfwjkd60wnqjf2irmx250dar6vwinhzv7mdxcpklfp";
+        sha256 = "0dzrlajzdrc21ivq9hx86jn6b045v6m947q48qwcq8ydnbklp7cw";
         libName = "web_sys";
         authors = [
           "The wasm-bindgen Developers"
@@ -14893,7 +14940,7 @@ rec {
         dependencies = [
           {
             name = "windows-sys";
-            packageId = "windows-sys 0.52.0";
+            packageId = "windows-sys 0.61.2";
             target = { target, features }: (target."windows" or false);
             features = [ "Win32_Foundation" "Win32_Storage_FileSystem" "Win32_System_Console" "Win32_System_SystemInformation" ];
           }
@@ -15561,7 +15608,7 @@ rec {
           "Win32_Web" = [ "Win32" ];
           "Win32_Web_InternetExplorer" = [ "Win32_Web" ];
         };
-        resolvedDefaultFeatures = [ "Win32" "Win32_Foundation" "Win32_Networking" "Win32_Networking_WinSock" "Win32_Security" "Win32_Security_Cryptography" "Win32_Storage" "Win32_Storage_FileSystem" "Win32_System" "Win32_System_Console" "Win32_System_Diagnostics" "Win32_System_Diagnostics_Debug" "Win32_System_IO" "Win32_System_SystemInformation" "Win32_System_Threading" "default" ];
+        resolvedDefaultFeatures = [ "Win32" "Win32_Foundation" "Win32_System" "Win32_System_Threading" "default" ];
       };
       "windows-sys 0.61.2" = rec {
         crateName = "windows-sys";
@@ -15823,7 +15870,7 @@ rec {
           "Win32_Web" = [ "Win32" ];
           "Win32_Web_InternetExplorer" = [ "Win32_Web" ];
         };
-        resolvedDefaultFeatures = [ "Wdk" "Wdk_Foundation" "Wdk_Storage" "Wdk_Storage_FileSystem" "Wdk_System" "Wdk_System_IO" "Win32" "Win32_Foundation" "Win32_Networking" "Win32_Networking_WinSock" "Win32_Security" "Win32_Storage" "Win32_Storage_FileSystem" "Win32_System" "Win32_System_Console" "Win32_System_IO" "Win32_System_Pipes" "Win32_System_Threading" "Win32_System_WindowsProgramming" "default" ];
+        resolvedDefaultFeatures = [ "Wdk" "Wdk_Foundation" "Wdk_Storage" "Wdk_Storage_FileSystem" "Wdk_System" "Wdk_System_IO" "Win32" "Win32_Foundation" "Win32_Networking" "Win32_Networking_WinSock" "Win32_Security" "Win32_Security_Cryptography" "Win32_Storage" "Win32_Storage_FileSystem" "Win32_System" "Win32_System_Console" "Win32_System_Diagnostics" "Win32_System_Diagnostics_Debug" "Win32_System_IO" "Win32_System_Pipes" "Win32_System_SystemInformation" "Win32_System_Threading" "Win32_System_WindowsProgramming" "default" ];
       };
       "windows-targets" = rec {
         crateName = "windows-targets";
@@ -16107,7 +16154,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "fold" "visit" ];
           }
           {
@@ -16223,7 +16270,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "fold" "visit" ];
           }
           {
@@ -16357,7 +16404,7 @@ rec {
           }
           {
             name = "syn";
-            packageId = "syn 3.0.10";
+            packageId = "syn 3.0.11";
             features = [ "extra-traits" ];
           }
         ];
