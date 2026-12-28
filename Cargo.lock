@@ -1660,7 +1660,7 @@ dependencies = [
  "jni-sys",
  "log",
  "simd_cesu8",
- "thiserror 2.0.25",
+ "thiserror 2.0.26",
  "windows-link 0.100.0",
 ]
 
@@ -2043,7 +2043,7 @@ dependencies = [
  "futures-sink",
  "js-sys",
  "pin-project-lite",
- "thiserror 2.0.25",
+ "thiserror 2.0.26",
  "tracing",
 ]
 
@@ -2074,7 +2074,7 @@ dependencies = [
  "opentelemetry_sdk",
  "prost",
  "reqwest 0.13.5",
- "thiserror 2.0.25",
+ "thiserror 2.0.26",
  "tokio",
  "tonic",
  "tonic-types",
@@ -2112,7 +2112,7 @@ dependencies = [
  "percent-encoding",
  "portable-atomic",
  "rand 0.9.5",
- "thiserror 2.0.25",
+ "thiserror 2.0.26",
  "tokio",
  "tokio-stream",
 ]
@@ -2458,7 +2458,7 @@ dependencies = [
  "rustc-hash",
  "rustls",
  "socket2",
- "thiserror 2.0.25",
+ "thiserror 2.0.26",
  "tokio",
  "tracing",
  "web-time",
@@ -2481,7 +2481,7 @@ dependencies = [
  "rustls",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.25",
+ "thiserror 2.0.26",
  "tinyvec",
  "tracing",
  "web-time",
@@ -3244,7 +3244,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2 0.10.9",
- "thiserror 2.0.25",
+ "thiserror 2.0.26",
  "tonic",
  "tower-cookies",
  "tower-http 0.7.1",
@@ -3377,7 +3377,7 @@ dependencies = [
  "serde_qs",
  "service_conventions",
  "signal-hook",
- "thiserror 2.0.25",
+ "thiserror 2.0.26",
  "tokio",
  "toml",
  "tower-http 0.7.1",
@@ -3526,11 +3526,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.25"
+version = "2.0.26"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "42bb9719759669f24337b13e09da6726d9cf6c1528d801f7a751f62760f25107"
+checksum = "eed097e7ea265c0cc610729d5a2542355ca5767d9611d32047dd348bb81eb622"
 dependencies = [
- "thiserror-impl 2.0.25",
+ "thiserror-impl 2.0.26",
 ]
 
 [[package]]
@@ -3546,9 +3546,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.25"
+version = "2.0.26"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ed5b08946cafb02db38585bb7ef0bc58b735a1ae0eff9a12e13e67ed3f10fe98"
+checksum = "9123361536d497a5b4cf8fec9ff0206aeeb0279cf109811f238a64a956fa8e16"
 dependencies = [
  "proc-macro2",
  "quote",
