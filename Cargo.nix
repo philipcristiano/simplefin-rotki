@@ -4421,9 +4421,9 @@ rec {
       };
       "hyper-util" = rec {
         crateName = "hyper-util";
-        version = "0.1.22";
+        version = "0.1.23";
         edition = "2024";
-        sha256 = "12i6iqv84axyf8hc57wq5gqz72c42jdbw7n3m9lgn04697q69bwl";
+        sha256 = "19x22iv9g2awh0zbs8hfzzlnvkz3qk2gxky7s4gf15hm7l9vrmiy";
         libName = "hyper_util";
         authors = [
           "Sean McArthur <sean@seanmonstar.com>"
@@ -4549,7 +4549,7 @@ rec {
         ];
         features = {
           "client" = [ "hyper/client" "dep:tracing" "dep:futures-channel" "dep:tower-service" ];
-          "client-legacy" = [ "client" "tokio/sync" "dep:futures-util" "dep:httparse" "dep:sync_wrapper" "dep:libc" "dep:socket2" ];
+          "client-legacy" = [ "client" "tokio/sync" "dep:futures-util" "futures-util/alloc" "dep:httparse" "dep:sync_wrapper" "dep:libc" "dep:socket2" ];
           "client-pool" = [ "client" "dep:futures-util" "dep:slab" "dep:tower-layer" "tokio/sync" ];
           "client-proxy" = [ "client" "dep:base64" "dep:ipnet" "dep:percent-encoding" ];
           "client-proxy-system" = [ "dep:system-configuration" "dep:windows-registry" ];
@@ -6776,7 +6776,7 @@ rec {
           }
           {
             name = "reqwest";
-            packageId = "reqwest 0.13.5";
+            packageId = "reqwest 0.13.6";
             optional = true;
             usesDefaultFeatures = false;
           }
@@ -6838,7 +6838,7 @@ rec {
           }
           {
             name = "reqwest";
-            packageId = "reqwest 0.13.5";
+            packageId = "reqwest 0.13.6";
             optional = true;
             usesDefaultFeatures = false;
           }
@@ -9142,11 +9142,11 @@ rec {
         };
         resolvedDefaultFeatures = [ "__rustls" "__rustls-ring" "__tls" "rustls-tls" "rustls-tls-webpki-roots" "rustls-tls-webpki-roots-no-provider" ];
       };
-      "reqwest 0.13.5" = rec {
+      "reqwest 0.13.6" = rec {
         crateName = "reqwest";
-        version = "0.13.5";
+        version = "0.13.6";
         edition = "2021";
-        sha256 = "0ac0n0g7xaffc6q3dhn9rixr4h1f0h7533l1smrxv1n1bjkwz88n";
+        sha256 = "1rpbhp3ml830h0mahsxdfcfql6hvnzqn16yfwq3r8b7pw7lm61hf";
         authors = [
           "Sean McArthur <sean@seanmonstar.com>"
         ];
@@ -9154,6 +9154,8 @@ rec {
           {
             name = "base64";
             packageId = "base64 0.23.1";
+            usesDefaultFeatures = false;
+            features = [ "std" ];
           }
           {
             name = "bytes";
@@ -9303,7 +9305,7 @@ rec {
           }
           {
             name = "tower-http";
-            packageId = "tower-http 0.6.11";
+            packageId = "tower-http 0.7.1";
             usesDefaultFeatures = false;
             target = { target, features }: (!(("wasm32" == target."arch" or null) && (("unknown" == target."os" or null) || ("none" == target."os" or null))));
             features = [ "follow-redirect" ];
@@ -9396,7 +9398,7 @@ rec {
           "deflate" = [ "tower-http/decompression-deflate" ];
           "form" = [ "dep:serde" "dep:serde_urlencoded" ];
           "gzip" = [ "tower-http/decompression-gzip" ];
-          "hickory-dns" = [ "dep:hickory-resolver" "dep:once_cell" ];
+          "hickory-dns" = [ "dep:hickory-resolver" ];
           "http2" = [ "dep:h2" "hyper/http2" "hyper-util/http2" "hyper-rustls?/http2" ];
           "http3" = [ "rustls" "dep:h3" "dep:h3-quinn" "dep:quinn" "tokio/macros" ];
           "json" = [ "dep:serde" "dep:serde_json" ];
@@ -11683,7 +11685,7 @@ rec {
           }
           {
             name = "reqwest";
-            packageId = "reqwest 0.13.5";
+            packageId = "reqwest 0.13.6";
             usesDefaultFeatures = false;
             features = [ "rustls" "json" "query" ];
           }
@@ -13357,6 +13359,12 @@ rec {
             usesDefaultFeatures = false;
           }
           {
+            name = "futures-util";
+            packageId = "futures-util";
+            optional = true;
+            usesDefaultFeatures = false;
+          }
+          {
             name = "http";
             packageId = "http";
           }
@@ -13387,6 +13395,11 @@ rec {
             features = [ "io" ];
           }
           {
+            name = "tower";
+            packageId = "tower";
+            optional = true;
+          }
+          {
             name = "tower-layer";
             packageId = "tower-layer";
           }
@@ -13400,11 +13413,20 @@ rec {
             optional = true;
             usesDefaultFeatures = false;
           }
+          {
+            name = "url";
+            packageId = "url";
+            optional = true;
+          }
         ];
         devDependencies = [
           {
             name = "bytes";
             packageId = "bytes";
+          }
+          {
+            name = "futures-util";
+            packageId = "futures-util";
           }
           {
             name = "http-body";
@@ -13414,6 +13436,11 @@ rec {
             name = "tokio";
             packageId = "tokio";
             features = [ "full" ];
+          }
+          {
+            name = "tower";
+            packageId = "tower";
+            features = [ "buffer" "util" "retry" "make" "timeout" ];
           }
         ];
         features = {
@@ -13451,7 +13478,7 @@ rec {
           "uuid" = [ "dep:uuid" ];
           "validate-request" = [ "mime" ];
         };
-        resolvedDefaultFeatures = [ "compression-gzip" "default" "futures-core" "tokio-util" "trace" "tracing" ];
+        resolvedDefaultFeatures = [ "compression-gzip" "default" "follow-redirect" "futures-core" "futures-util" "tokio-util" "tower" "trace" "tracing" ];
       };
       "tower-layer" = rec {
         crateName = "tower-layer";
